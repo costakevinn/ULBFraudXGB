@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+*_scored.csv
+docs/*.aux
+docs/*.log
+docs/*.toc
+docs/*.out
