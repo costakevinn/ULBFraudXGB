@@ -7,3 +7,6 @@ docs/*.aux
 docs/*.log
 docs/*.toc
 docs/*.out
+
+# Personal work notes, not part of the repository
+STATUS.md
